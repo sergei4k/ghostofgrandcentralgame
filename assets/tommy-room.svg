@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 180" shape-rendering="crispEdges">
+  <defs>
+    <pattern id="stone" width="40" height="24" patternUnits="userSpaceOnUse">
+      <path fill="#c7b89c" d="M0 0h40v24H0z"/>
+      <path fill="#b3a184" d="M0 23h40v1H0zM39 0h1v24h-1z"/>
+      <path fill="#d6c8ae" d="M1 1h37v1H1z"/>
+    </pattern>
+  </defs>
+  <path fill="url(#stone)" d="M0 0h160v180H0z"/>
+  <path fill="#e0d1b5" d="M7 0h16v180H7zM137 0h16v180h-16z"/>
+  <path fill="#a59376" d="M7 0h3v180H7zM137 0h3v180h-3z"/>
+  <path fill="#f0e3ca" d="M14 0h3v180h-3zM144 0h3v180h-3z"/>
+  <path fill="#8b826e" d="M29 24h102v126H29z"/>
+  <path fill="#b2b6aa" d="M33 28h94v118H33z"/>
+  <path fill="#76654e" d="M29 24h102v4H29zM29 61h102v3H29zM29 105h102v3H29zM48 24h3v126h-3zM108 24h3v126h-3z"/>
+  <path fill="#c7c9b8" d="M34 29h13v30H34zM112 29h14v30h-14z"/>
+</svg>

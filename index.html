@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#39322b">
+  <title>The Ghost of Grand Central | An interactive story</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="pixel.css">
+  <link rel="stylesheet" href="frame.css">
+  <link rel="stylesheet" href="terminal-theme.css">
+  <script defer src="game.js"></script>
+  <script defer src="frame.js"></script>
+  <script defer src="sound.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="The Ghost of Grand Central home"><span class="brand-mark">G<span>C</span></span><span>THE GHOST OF<br><strong>GRAND CENTRAL</strong></span></a>
+    <span class="top-note">AN INTERACTIVE FIELD GUIDE <span> / </span> NYC</span>
+    <button class="header-button" data-action="about">HISTORY <span>↗</span></button>
+    <button class="sound-toggle" data-action="sound" aria-label="Mute sound effects" aria-pressed="true">SFX</button>
+  </header>
+
+  <main id="home">
+    <section class="hero" id="intro">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="dot"></span> AN INTERACTIVE HISTORY EXPERIENCE <span class="eyebrow-line"></span> NO. 01</div>
+        <h1>A ghost with<br><em>a story.</em></h1>
+        <p class="hero-copy">A ghost has been waiting in Grand Central for over a century. Find his lost memories, uncover the terminal’s history, and help him move on.</p>
+        <div class="hero-actions"><button class="button button-light" data-action="start">MEET TOMMY <span>↗</span></button><span class="duration"><span class="clock-icon">◷</span> 10–15 MINUTES <small>3 MEMORIES · SELF-GUIDED</small></span></div>
+        <p class="hero-actions">Not at Grand Central? Click on "HISTORY" above to learn everything you need to complete the game. </p>
+        <div class="hero-bottom"><span>EST. 1913</span><span class="hero-bottom-line"></span><span>NEW YORK, NY</span></div>
+      </div>
+      
+      <div class="hero-art" aria-label="Illustration of the arched windows and clock of Grand Central Terminal" role="img">
+        <div class="art-caption"><span>FIG. 01</span><span>THE MAIN CONCOURSE<br>GRAND CENTRAL TERMINAL</span></div>
+        <svg viewBox="0 0 700 750" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs><pattern id="grid" width="35" height="35" patternUnits="userSpaceOnUse"><path d="M35 0H0V35" fill="none" stroke="#d6c6a3" stroke-opacity=".12"/></pattern><pattern id="window" width="30" height="37" patternUnits="userSpaceOnUse"><path d="M0 0H30M0 0V37" fill="none" stroke="#283d36" stroke-width="5"/></pattern></defs>
+          <rect width="700" height="750" fill="#a99875"/><rect width="700" height="750" fill="url(#grid)"/>
+          <path d="M0 85Q350 -100 700 85V750H0Z" fill="#6e7561" stroke="#d6c6a3" stroke-width="7"/>
+          <path d="M0 143Q350 -55 700 143M0 169Q350 -25 700 169" fill="none" stroke="#d9c9a5" stroke-width="6" opacity=".6"/>
+          <g fill="#d3c8a8" stroke="#434f42" stroke-width="9"><path d="M38 547V337a78 78 0 0 1 156 0v210Z"/><path d="M231 547V280a119 119 0 0 1 238 0v267Z"/><path d="M506 547V337a78 78 0 0 1 156 0v210Z"/></g>
+          <g fill="url(#window)"><path d="M38 547V337a78 78 0 0 1 156 0v210Z"/><path d="M231 547V280a119 119 0 0 1 238 0v267Z"/><path d="M506 547V337a78 78 0 0 1 156 0v210Z"/></g>
+          <path d="M0 550H700V750H0Z" fill="#8a886f"/><path d="M0 572H700M0 610H700M0 700H700" stroke="#c6b99b" stroke-width="8"/>
+          <path d="M220 750V672Q350 620 480 672V750" fill="#2c433a" stroke="#d1bd90" stroke-width="8"/><path d="M210 674H490" stroke="#d1bd90" stroke-width="13"/>
+          <path d="M350 580V634" stroke="#d1bd90" stroke-width="8"/><circle cx="350" cy="565" r="37" fill="#d8c796" stroke="#35463a" stroke-width="7"/><circle cx="350" cy="565" r="28" fill="none" stroke="#35463a" stroke-width="2"/><path d="M350 545V565L362 572" fill="none" stroke="#35463a" stroke-width="3"/>
+          <g fill="#e9daba" opacity=".75"><circle cx="97" cy="84" r="2"/><circle cx="170" cy="52" r="2"/><circle cx="275" cy="72" r="2"/><circle cx="423" cy="50" r="2"/><circle cx="536" cy="80" r="2"/><circle cx="619" cy="97" r="2"/></g>
+        </svg>
+        <div class="art-stamp"><span>NEW YORK CITY</span><strong>GCT</strong><span>EST. 1913</span></div>
+      </div>
+    </section>
+
+    <section class="brief section-wrap" id="story">
+      <div class="section-label"><span>01 / THE BRIEF</span><span class="rule"></span><span>THE CASE FOR PRESERVATION</span></div>
+      <div class="brief-grid"><div><p class="kicker">A LITTLE HISTORY</p><h2>It almost<br><em>looked different.</em></h2></div><div class="brief-copy"><p>In the 1960s, a proposal to build a tower above Grand Central set off a fight over the future of the terminal. The question: could a city protect a landmark, even when its owners wanted to develop it?</p><p>In 1978, the U.S. Supreme Court upheld the application of New York City’s landmarks law to Grand Central. Today, the terminal remains a place to pass through, meet up, and look up.</p><a href="https://supreme.justia.com/cases/federal/us/438/104/" target="_blank" rel="noopener noreferrer">EXPLORE THE COURT CASE <span>↗</span></a></div></div>
+      <div class="timeline"><div><strong>1913</strong><span>THE TERMINAL OPENS</span></div><div><strong>1967</strong><span>LANDMARK DESIGNATION</span></div><div><strong>1978</strong><span>SUPREME COURT DECISION</span></div></div>
+    </section>
+
+    <section class="investigation section-wrap" id="investigation">
+      <div class="section-label"><span>02 / YOUR ASSIGNMENT</span><span class="rule"></span><span>THE INVESTIGATION</span></div>
+      <div class="investigation-heading"><div><p class="kicker">YOUR FIELD GUIDE AWAITS</p><h2>Look closer.<br><em>Find the story.</em></h2></div><p>Three stops. Three pieces of evidence. One remarkable place. Bring your curiosity and let the terminal tell its story.</p></div>
+      <div class="mission-list"><div><span>01</span><div><h3>The meeting place</h3><p>Find the clock at the heart of the concourse.</p></div><span>OBSERVE ↗</span></div><div><span>02</span><div><h3>The ceiling above</h3><p>Look up and discover a sky indoors.</p></div><span>DISCOVER ↗</span></div><div><span>03</span><div><h3>The preservation case</h3><p>Put the history together.</p></div><span>UNCOVER ↗</span></div></div>
+      <button class="button button-dark" data-action="start">OPEN YOUR FIELD GUIDE <span>↗</span></button>
+      <p class="safety">Please stay in public areas, keep pathways clear, and follow terminal rules. The investigator role is fictional; the history is real.</p>
+    </section>
+  </main>
+  <footer><span>GRAND CENTRAL, SAVED</span><span>A STUDENT PROJECT · MADE FOR CURIOUS MINDS</span><span>NEW YORK, NY / 1913–TODAY</span></footer>
+
+  <dialog id="game-dialog" aria-labelledby="game-title">
+    <div class="dialog-top"><span>GRAND CENTRAL</span><div id="lives" class="lives" role="status" aria-live="polite"></div><button class="sound-toggle" data-action="sound" aria-label="Mute sound effects" aria-pressed="true">SFX</button><button data-action="close" aria-label="Close game">×</button></div>
+    <div id="game-content"></div>
+  </dialog>
+  <dialog id="history-dialog" aria-labelledby="history-title">
+    <div class="dialog-top"><span>THE GRAND CENTRAL PRESERVATION PROJECT</span><button class="sound-toggle" data-action="sound" aria-label="Mute sound effects" aria-pressed="true">SFX</button><button data-action="close-history" aria-label="Close history">×</button></div>
+    <div class="game-body history-timeline">
+      <div class="history-intro"><p class="kicker">A NEW YORK STORY</p><h2 id="history-title">The Timeline</h2><p>Follow the moments that shaped Grand Central, from a steam-age depot to a living landmark.</p></div>
+      <article class="history-event"><time datetime="1871">1871</time><div><span class="history-era">THE BEGINNING</span><h3>Grand Central Depot opens</h3><p>Three railroads share a new station at 42nd Street. This is the predecessor of today’s terminal.</p></div></article>
+      <article class="history-event"><time datetime="1902">1902</time><div><span class="history-era">A TURNING POINT</span><h3>From steam to electricity</h3><p>A collision in the smoke-filled Park Avenue Tunnel helps drive the switch to electric trains and a new terminal.</p></div></article>
+      <article class="history-event history-event-key"><time datetime="1913-02-02">1913</time><div><span class="history-era">FEBRUARY 2</span><h3>The terminal we know opens</h3><p>Grand Central Terminal welcomes the public. Its Main Concourse features the famous four-faced meeting clock and a celestial ceiling painted with constellations and stars.</p></div></article>
+      <article class="history-event"><time datetime="1967-08-02">1967</time><div><span class="history-era">PROTECTION</span><h3>A New York City landmark</h3><p>The city designates Grand Central a landmark, protecting it under the landmarks preservation law.</p></div></article>
+      <article class="history-event"><time datetime="1968">1968</time><div><span class="history-era">UNDER THREAT</span><h3>A tower above the terminal?</h3><p>A developer proposes a 55-story tower above the terminal. The plan is rejected, leading to a years-long legal battle over preservation.</p></div></article>
+      <article class="history-event history-event-key"><time datetime="1978-06-26">1978</time><div><span class="history-era">JUNE 26</span><h3>Preservation wins in court</h3><p>The U.S. Supreme Court upholds New York City’s landmark preservation law as applied to Grand Central Terminal.</p></div></article>
+      <article class="history-event"><time datetime="1998">1998</time><div><span class="history-era">RENEWAL</span><h3>A landmark restored</h3><p>A major restoration culminates in a rededication, revealing the cleaned ceiling and renewing the terminal’s public spaces.</p></div></article>
+      <article class="history-event history-event-key"><time datetime="2023">2023</time><div><span class="history-era">A NEW CONNECTION</span><h3>Grand Central Madison opens</h3><p>Long Island Rail Road service arrives beneath the terminal, connecting Long Island directly to Manhattan’s East Side.</p></div></article>
+      <article class="history-event history-event-now"><span class="history-year">NOW</span><div><span class="history-era">THE STORY CONTINUES</span><h3>A living part of New York</h3><p>Metro-North and LIRR bring travelers to Grand Central, while its halls remain a place to meet, explore, and look up.</p></div></article>
+      <p class="game-note">Tommy Quinn, his death during construction, and his ghost story are fictional. Grand Central and its preservation story are real.</p>
+      <div class="fact"><span>TIMELINE SOURCES</span><p>Want to learn more? Read the history behind the game.</p><a href="https://gcthistory.com/" target="_blank" rel="noopener noreferrer">NEW YORK TRANSIT MUSEUM ↗</a><br><a href="https://supreme.justia.com/cases/federal/us/438/104/" target="_blank" rel="noopener noreferrer">THE SUPREME COURT DECISION ↗</a><br><a href="https://grandcentralterminal.com/history/" target="_blank" rel="noopener noreferrer">GRAND CENTRAL HISTORY ↗</a></div>
+      <button class="button button-dark wide" data-action="close-history">BACK TO THE GAME <span>↗</span></button>
+    </div>
+  </dialog>
+</body>
+</html>

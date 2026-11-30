@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 180" shape-rendering="crispEdges">
+  <defs>
+    <pattern id="stone" width="40" height="24" patternUnits="userSpaceOnUse">
+      <path fill="#c7b89c" d="M0 0h40v24H0z"/>
+      <path fill="#b3a184" d="M0 23h40v1H0zM39 0h1v24h-1z"/>
+      <path fill="#d6c8ae" d="M1 1h37v1H1z"/>
+    </pattern>
+    <pattern id="tweed" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path fill="#675649" d="M0 0h6v6H0z"/>
+      <path fill="#87705a" d="M0 0h2v1H0zM3 3h2v1H3z"/>
+      <path fill="#4e443c" d="M2 1h1v2H2zM5 4h1v2H5z"/>
+    </pattern>
+  </defs>
+  <!-- Quiet limestone and bronze architecture behind the portrait. -->
+  <path fill="url(#stone)" d="M0 0h160v180H0z"/>
+  <path fill="#e0d1b5" d="M7 0h16v180H7zM137 0h16v180h-16z"/>
+  <path fill="#a59376" d="M7 0h3v180H7zM137 0h3v180h-3z"/>
+  <path fill="#f0e3ca" d="M14 0h3v180h-3zM144 0h3v180h-3z"/>
+  <path fill="#8b826e" d="M29 24h102v126H29z"/>
+  <path fill="#b2b6aa" d="M33 28h94v118H33z"/>
+  <path fill="#76654e" d="M29 24h102v4H29zM29 61h102v3H29zM29 105h102v3H29zM48 24h3v126h-3zM108 24h3v126h-3z"/>
+  <path fill="#c7c9b8" d="M34 29h13v30H34zM112 29h14v30h-14z"/>
+  <!-- A narrow cool rim marks Tommy as a ghost, not a green figure. -->
+  <path fill="#b9d2d0" d="M58 17h34v3h12v6h7v20h-3v22h-5v14h-7v9h18v6h13v10h7v23h6v50H20v-49h5v-22h7V98h14v-7h15V78h-8V65h-6V35h5V23h6z"/>
+  <!-- Shirt and shoulders: slim adult silhouette, rolled work sleeves. -->
+  <path fill="#887f70" d="M59 91h37v3h16v6h12v12h6v24h6v44H25v-43h5v-24h6v-12h13v-7h10z"/>
+  <path fill="#e5d9be" d="M56 94h18v10h14V94h16v6h14v12h7v28h7v40H29v-40h6v-28h7v-10h14z"/>
+  <path fill="#c4b397" d="M42 108h6v28h-5v16h-8v28h-6v-40h6v-28h7zM112 107h6v13h7v25h-6v-20h-7z"/>
+  <path fill="#f4e9d1" d="M39 115h4v24h-5v8h-4v-8h5zM118 126h4v18h-4z"/>
+  <!-- Neck, ears, jaw, and shaded young clean-shaven face. -->
+  <path fill="#ae785a" d="M67 73h24v24l-9 13-17-13z"/>
+  <path fill="#d4a47b" d="M70 77h18v17h-6v8h-8v-8h-4z"/>
+  <path fill="#e5b98c" d="M72 80h8v12h-8z"/>
+  <path fill="#a06c52" d="M52 48h7v17h-7v-4h-3V51h3zM98 48h6v13h-3v5h-5z"/>
+  <path fill="#deb089" d="M53 51h4v10h-3v-4h-2v-4h1zM98 51h3v8h-3z"/>
+  <path fill="#bf8c68" d="M57 35h37v5h5v28h-5v10h-5v5H69v-4h-6v-8h-4V58h-2z"/>
+  <path fill="#e5b88e" d="M61 37h29v5h5v23h-4v10h-5v5H71v-5h-5v-9h-4V52h-1z"/>
+  <path fill="#f0cba2" d="M63 42h18v8h-3v12H65v-9h-2zM67 64h9v6h-9zM73 75h12v3H73z"/>
+  <path fill="#cc9873" d="M88 43h7v21h-5v8h-4v-7h2zM63 58h3v6h-3z"/>
+  <!-- Chestnut hair under a tweed flat cap. -->
+  <path fill="#46382f" d="M55 34h42v5h3v14h-5v-8h-5v-5H69v4h-7v9h-5v10h-3z"/>
+  <path fill="#73503a" d="M58 37h10v5h-6v7h-4zM85 36h9v5h-9zM95 44h3v7h-3z"/>
+  <path fill="#96704b" d="M60 37h7v2h-7zM89 37h5v2h-5z"/>
+  <!-- Brows, eye whites and irises keep the portrait human and youthful. -->
+  <path fill="#674733" d="M64 49h10v2H64zM84 49h9v2h-9z"/>
+  <path fill="#f4e8d2" d="M65 53h9v3h-9zM83 53h9v3h-9z"/>
+  <path fill="#443b31" d="M69 52h3v5h-3zM85 52h3v5h-3z"/>
+  <path fill="#fff5df" d="M69 53h1v1h-1zM85 53h1v1h-1z"/>
+  <path fill="#aa7657" d="M76 53h2v10h4v2h-7v-3h1z"/>
+  <path fill="#f5cfa4" d="M78 55h2v7h-2z"/>
+  <path fill="#9e6550" d="M73 69h12v2H73z"/>
+  <path fill="#edc09a" d="M75 71h8v2h-8z"/>
+  <path fill="#bd8969" d="M70 76h3v2h-3zM87 74h2v3h-2z"/>
+  <!-- Low, sloped early-1900s flat cap, with seam and short peak. -->
+  <path fill="#463c34" d="M52 29h5v-6h10v-4h23v3h11v6h6v12H51V29z"/>
+  <path fill="url(#tweed)" d="M55 29h5v-5h10v-3h18v3h11v5h5v8H54z"/>
+  <path fill="#9b8469" d="M61 25h10v-2h17v2H72v2H61zM59 28h3v2h-3z"/>
+  <path fill="#483e35" d="M78 24h2v5h2v8h-2v-7h-2z"/>
+  <path fill="#3b332d" d="M51 37h56v4H93v3H63v-2H51z"/>
+  <path fill="#8c7357" d="M57 37h44v2H57z"/>
+  <!-- Collarless shirt opening, small buttons and a fitted wool waistcoat. -->
+  <path fill="#f5ead4" d="M64 92h7l9 12-8 8-12-14zM89 92h6l5 7-12 13-8-8z"/>
+  <path fill="#b5a58a" d="M79 108h3v51h-3z"/>
+  <path fill="#8d7d65" d="M79 116h2v2h-2zM79 126h2v2h-2z"/>
+  <path fill="#4b443e" d="M55 98h7l10 17 7 14v44l-18 7H44v-42h4v-25zM99 98h7l6 17v23h5v42H94l-13-7v-44l10-17z"/>
+  <path fill="#61574b" d="M56 103h5l11 23 4 5v38l-15 7H49v-36h4v-25zM101 104h3l4 14v23h4v35H96l-11-7v-38l10-15z"/>
+  <path fill="#887964" d="M58 106h2l11 24h-3l-9-18zM99 106h3l-7 17-6 8h-3l7-10z"/>
+  <path fill="#3e3933" d="M55 144h17v3H55zM92 144h14v3H92zM77 129h5v44h-5z"/>
+  <path fill="#b99a60" d="M78 133h2v2h-2zM78 145h2v2h-2zM78 157h2v2h-2zM78 169h2v2h-2z"/>
+  <!-- Pocket watch chain, linked in tiny brass pixel steps. -->
+  <path fill="#d0b47a" d="M82 143h2v3h3v3h4v2h5v-2h4v-3h3v-3h2v4h-3v4h-5v2h-7v-2h-4v-3h-4z"/>
+  <path fill="#907444" d="M94 146h10v2H94z"/>
+  <!-- Cuffed sleeves and forearm shading. -->
+  <path fill="#f2e5ca" d="M29 148h16v8H28v-5h1zM117 148h15v8h-15z"/>
+  <path fill="#aa997d" d="M29 154h16v2H29zM117 154h15v2h-15z"/>
+  <path fill="#d0a27d" d="M29 156h15v24H27v-15h2zM118 156h14v24h-16v-13h2z"/>
+  <path fill="#e6bb90" d="M30 158h7v22h-8v-13h1zM120 158h6v22h-8v-13h2z"/>
+  <path fill="#ac7e60" d="M41 158h3v22h-3zM130 158h2v22h-2z"/>
+  <!-- Sparse spectral flecks, deliberately cooler than the stone. -->
+  <g fill="#e0ece4"><path d="M21 74h2v6h-2zM19 76h6v2h-6zM131 46h2v6h-2zM129 48h6v2h-6zM17 131h2v2h-2zM140 114h2v2h-2zM111 83h2v2h-2z"/></g>
+</svg>

@@ -1,0 +1,64 @@
+/* Shared pixel-art treatment for the title, dialogue, and investigation screens. */
+:root{--pixel:'Pixelify Sans',monospace;--paper:#eee9d7;--line:#a3ac91}
+body{font-family:var(--pixel);background:#182d29;background-image:repeating-linear-gradient(0deg,transparent 0 7px,#223831 7px 8px)}
+h1,h2,.brand-mark,.art-stamp strong,.timeline strong,.mission-list h3,.question-block h3,.fact h3,.guide strong,.speech p,.map-label,.map-small{font-family:var(--pixel);font-style:normal;letter-spacing:0}
+h1 em,h2 em,.brand-mark span{font-style:normal}
+.topbar{border-bottom:4px solid #a99a70;background:var(--paper)}
+.brand,.brand strong{font-size:11px;letter-spacing:.03em}
+.brand-mark{display:flex;align-items:center;justify-content:center;flex:none;padding:0;font-size:20px;border:2px solid var(--green);box-shadow:3px 3px 0 #b4b79c}
+.brand-mark span{margin-left:0}
+.header-button{font-size:12px;border:2px solid var(--green);padding:9px 10px;box-shadow:3px 3px 0 #b4b79c;letter-spacing:0}
+.hero-art{background:#29473f;border-bottom:4px solid #a99a70;height:clamp(240px,36dvh,320px)}
+.hero-art>svg{display:none}
+.hero-art{background-image:url('assets/terminal-pixel.svg');background-size:cover;background-position:center;image-rendering:pixelated}
+.art-caption{font-size:10px;letter-spacing:.04em;top:12px;left:12px;right:12px;text-shadow:2px 2px #203b35}
+.art-stamp{border:2px solid #d0c395;border-radius:0;transform:none;width:64px;height:58px;right:12px;bottom:12px;background:#203b35;font-size:7px;letter-spacing:0;box-shadow:4px 4px 0 #132a25}
+.art-stamp strong{font-size:20px}
+.hero-content{padding:24px}
+.eyebrow{font-size:10px;letter-spacing:.04em;white-space:normal;flex-wrap:wrap;gap:8px}
+.dot{width:8px;height:8px;border-radius:0;box-shadow:3px 3px 0 #132a25}
+.eyebrow-line{height:2px;width:16px}
+.hero h1{font-size:clamp(42px,12vw,58px);line-height:1.05;margin:24px 0 16px;text-shadow:3px 3px 0 #132a25}
+.hero-copy{font-size:18px;line-height:1.45;color:#e0e4d2}
+.hero-actions{margin-top:24px}
+.button{font-size:14px;letter-spacing:.03em;border:2px solid #132a25;box-shadow:4px 4px 0 #132a25;min-height:54px;padding:12px 16px;gap:12px}
+.button-light{background:#d8c698}
+.button:not(:disabled):active,.header-button:active{transform:translate(2px,2px);box-shadow:2px 2px 0 #132a25}
+.duration{font-size:12px;letter-spacing:.04em}
+.duration small{font-size:10px}
+.hero-bottom{font-size:11px;letter-spacing:.05em}
+.hero-bottom-line,.rule{height:2px}
+dialog{border-inline:2px solid #132a25;box-shadow:8px 0 0 #132a25}
+.dialog-top{font-size:12px;letter-spacing:.02em;padding:12px 20px;border-bottom:4px solid #a99a70;gap:12px}
+.dialog-top button{min-width:44px;min-height:44px}
+.game-body h2,.dialogue-content h2{font-size:36px;line-height:1.1}
+.kicker,.question-label,.fact>span{font-size:12px;letter-spacing:.05em;color:#77603b}
+.game-meta,.dialogue-meta{font-size:11px;letter-spacing:.03em}
+.progress{height:10px;border:2px solid #a3ac91;margin-bottom:28px}
+.progress span{background:#8a754c}
+.game-body>p:not(.kicker),.fact p,.hint,.feedback{font-size:18px;line-height:1.45}
+.guide,.map-card,.fact,.speech{border:2px solid #a3ac91;box-shadow:4px 4px 0 #c9cdb7}
+.guide img{width:80px;height:96px;object-fit:cover;image-rendering:pixelated;border:2px solid #657d65}
+.guide span,.map-heading,.speech span{font-size:11px;letter-spacing:.02em}
+.guide strong{font-size:22px}
+.guide p,.map-card p,.dialogue-note,.game-note{font-size:14px;line-height:1.4}
+.question-block h3,.fact h3{font-size:24px}
+.option{font-size:17px;line-height:1.3;border:2px solid #a3ac91;background:#f4f0e1;min-height:52px}
+.option span{border:2px solid #a3ac91;font-size:14px}
+.option:hover:not(:disabled){border-color:var(--green)}
+.hint-button{font-size:14px;min-height:44px}
+.fact a,.brief-copy a{font-size:13px;letter-spacing:.02em}
+.dialogue-portrait{background:#29473f;border-bottom:4px solid #a99a70}
+.dialogue-portrait img,.ending-art{image-rendering:pixelated;object-fit:contain;background:#29473f}
+.dialogue-portrait>span{font-size:10px;letter-spacing:.03em}
+.speech p{font-size:22px;line-height:1.4}
+.speech:before{transform:none;top:-10px;width:14px;height:10px;border:0;border-left:2px solid #a3ac91;border-top:2px solid #a3ac91}
+.speech-player:before{border-left:0;border-right:2px solid #a3ac91}
+.archive-photo{border:2px solid #a3ac91;padding:6px;background:#e0dfce}
+.archive-photo figcaption{font-size:11px;letter-spacing:.02em}
+.timeline-choices .option b{font-size:13px}
+.timeline-order{font-size:14px!important}
+.mini-map{shape-rendering:crispEdges}
+.map-label{font-size:10px;letter-spacing:0}
+.map-small{font-size:9px;letter-spacing:0}
+@media(max-width:360px){.topbar{padding-inline:12px}.brand{gap:8px}.header-button span{margin-left:3px}.hero-content,.game-body,.dialogue-content{padding-inline:20px}.dialog-top{padding-inline:16px}.game-meta{gap:8px}.guide{gap:10px}.guide img{width:64px}.timeline-choices .option{gap:8px;font-size:15px}}
